@@ -1,0 +1,200 @@
+@font-face {
+    font-family: vazir;
+    src: url(/Vasir-Medium.ttf);
+}
+*
+{
+    font-family: vazir;
+    direction: rtl;
+    text-decoration: none;
+    margin: 0;
+    box-sizing: border-box;
+}
+header {
+    background-color: #fff;
+    min-height: 65px;
+    padding-top: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.logo {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #333;
+}
+
+.logo a {
+    color: #333;
+}
+nav {
+    display: flex;
+    gap: 1.5em;
+    justify-content: center;
+}
+nav a {
+    color: #333;
+    position: relative;
+}
+.home-page a.sign::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 1px;
+    background-color: #333;
+    bottom: -3px;
+    right: 0;
+}
+.search-box {
+    display: flex;
+    justify-content: center;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    padding: 0.3em;
+    width: 195px;
+    background-color: #f9f9f9;
+}
+.search-box input {
+    background-color: #f9f9f9;
+    border: none;
+}
+.search-box i {
+    color: #666;
+}
+.promo-bar {
+    padding: fixed;
+    background-color: #333;
+    color: #ccc;
+    top: 0;
+    left: 0;
+    z-index: 999;
+    text-align: center;
+    padding: 0.5rem 2rem;
+}
+.promo-bar a {
+    color: #e0e0e0;
+}
+.promo-bar .close-btn {
+    border: none;
+    background-color: transparent;
+    position: absolute;
+    left: 1rem;
+    cursor: pointer;
+    color: #e0e0e0;
+}
+.promo-login {
+    text-decoration: underline;
+    color: #fff;     
+    margin-right: 5px;
+}
+
+.lang-select {
+    position: absolute;
+    right: 1rem;
+    top: 0.1rem;
+    padding: 0.2rem 0.3rem;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    border: none;
+    outline: none;
+}
+
+.main-content {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5rem;
+    width: 80%;
+    margin: 50px auto;
+    margin-right: 280px;
+}
+
+
+.form-section {
+    flex: 1;
+    max-width: 400px;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.form-section h2 {
+    margin-bottom: 10px;
+    font-size: 27px;
+}
+.form-section p {
+    margin-bottom: 30px;
+    font-size: 16px;
+}
+.form-section input {
+    width: 100%;
+    padding: 10px 0;
+    margin-bottom: 28px;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    background-color: transparent;
+    font-size: 16px;
+}
+.main-btn {
+    width: 100%;
+    background-color:#d32f2f;
+    color: white;
+    border: none;
+    padding: 12px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 4px;
+}
+.google-btn {
+  width: 100%;
+  background-color: white;
+  color: #555;
+  border: 1px solid #ccc;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  gap: 8px;
+}
+.google-btn .google-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.image-section {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.image-section img {
+    width: 580px;
+    object-fit: cover;
+    margin-top: 2px;
+
+}
+.login-link {
+    margin-top: 10px;
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+}
+.login-link a {
+    text-decoration: underline;
+    margin-right: 8px;
+    color: #333
+}
+.log-in {
+    text-decoration: underline;
+    color: #333; 
+    cursor: pointer;
+    margin-right: 5px;  
+}
